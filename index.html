@@ -3,15 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kandeel Dashboard</title>
+<title>Kandeel</title>
 <meta name="description" content="Kandeel Developments · Gridline sales dashboard">
 <meta name="theme-color" content="#151515">
 <meta name="apple-mobile-web-app-title" content="Kandeel">
 <meta name="application-name" content="Kandeel">
-<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/kandeel-dashboard/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/kandeel-dashboard/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/kandeel-dashboard/icon-512.png">
+<link rel="apple-touch-icon" href="/kandeel-dashboard/icon-180.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/kandeel-dashboard/icon-180.png">
+<link rel="apple-touch-icon-precomposed" href="/kandeel-dashboard/icon-180.png">
+<link rel="manifest" href="/kandeel-dashboard/manifest.webmanifest">
 <style>
   :root { --ink:#151515; --kum:#935726; --sand:#EDE6DA; --amber:#CFC4B1; }
   * { box-sizing:border-box; margin:0; padding:0 }
@@ -33,14 +36,15 @@
 </head>
 <body>
 <div class="wrap">
-  <img class="icon" src="icon-192.png" alt="Kandeel">
+  <img class="icon" src="/kandeel-dashboard/icon-192.png" alt="Kandeel">
   <h1>GRIDLINE</h1>
   <div class="sub">SALES DASHBOARD</div>
   <div class="bar"></div>
   <a class="btn" id="go" href="#">Open Dashboard</a>
   <div class="how" id="how">
+    <p><b>Important:</b> add to home screen from <b>this page</b> (before pressing Open Dashboard).</p>
     <p><b>iPhone / iPad:</b> open this page in Safari &rarr; Share &rarr; <b>Add to Home Screen</b>.</p>
-    <p><b>Android:</b> open in Chrome &rarr; &#8942; &rarr; <b>Add to Home screen</b> / <b>Install app</b>.</p>
+    <p><b>Android:</b> open in Chrome &rarr; &#8942; &rarr; <b>Install app</b> / <b>Add to Home screen</b>.</p>
     <p><b>Computer:</b> Chrome &rarr; &#8942; &rarr; Cast, save and share &rarr; <b>Install page as app</b>.</p>
   </div>
   <div class="note">The Kandeel icon will appear on your home screen and open the dashboard directly.</div>
@@ -54,7 +58,6 @@
   if (launched) {
     location.replace(APP);
   } else if (history.replaceState) {
-    // so a home-screen bookmark made from this page opens the dashboard straight away
     history.replaceState(null, '', location.pathname + '?launch=1');
   }
 </script>

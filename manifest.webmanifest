@@ -1,15 +1,16 @@
 {
+  "id": "/kandeel-dashboard/",
   "name": "Kandeel Dashboard",
   "short_name": "Kandeel",
   "description": "Kandeel Developments · Gridline sales dashboard",
-  "start_url": "./?launch=1",
-  "scope": "./",
-  "display": "browser",
+  "start_url": "/kandeel-dashboard/?launch=1",
+  "scope": "/kandeel-dashboard/",
+  "display": "standalone",
   "background_color": "#151515",
   "theme_color": "#151515",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "/kandeel-dashboard/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/kandeel-dashboard/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/kandeel-dashboard/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
